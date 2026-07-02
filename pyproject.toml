@@ -1,0 +1,24 @@
+[project]
+name = "aiagent1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "faiss-cpu>=1.14.3",
+    "flashrank>=0.2.10",
+    "ipykernel>=7.3.0",
+    "jupyter>=1.1.1",
+    "langchain>=1.3.11",
+    "langchain-chroma>=1.1.0",
+    "langchain-community>=0.4.2",
+    "langchain-openai>=1.3.3",
+    "langchain-text-splitters>=1.1.2",
+    "langgraph>=1.2.6",
+    "notebook>=7.6.0",
+    "pypdf>=6.14.2",
+    "python-dotenv>=1.2.2",
+    "rank-bm25>=0.2.2",
+    "tiktoken>=0.13.0",
+]
